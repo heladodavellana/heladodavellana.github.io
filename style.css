@@ -1,0 +1,29 @@
+body {
+  background-color: white;
+}
+
+.cuerpo_principal {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.cuerpo_principal img {
+  max-width: 100%;
+}
+
+.cuerpo_principal p {
+  text-align: center;
+  font-size:150px;
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+
+
+.cabecera {
+  align-items: center;
+  text-align: center;
+  font-size:50px;
+  font-family:Arial;
+
+}
